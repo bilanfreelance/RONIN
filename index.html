@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RONIN — Creative &amp; Digital Studio, Tokyo</title>
+<meta name="description" content="RONIN is an independent creative &amp; digital studio from Tokyo. Branding, art direction, digital experiences, motion &amp; 3D for brands that refuse to follow the herd.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="RONIN — Creative &amp; Digital Studio">
+<meta property="og:description" content="Masterless creatives forged by Japanese culture. Built in Tokyo — shipped worldwide.">
+<meta property="og:image" content="assets/img/hero-visual.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e30100'/%3E%3Ctext x='32' y='47' font-size='40' text-anchor='middle' fill='%23fff' font-family='serif'%3E%E6%B5%AA%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/zalando-sans-expanded-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero-visual.webp" as="image">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" aria-hidden="true">
+  <div class="preloader__half preloader__half--a"></div>
+  <div class="preloader__half preloader__half--b"></div>
+  <div class="preloader__inner">
+    <div class="preloader__top">
+      <span>RONIN STUDIO — TOKYO</span>
+      <span>浪人 / MASTERLESS BY CHOICE</span>
+    </div>
+    <div class="preloader__kanji"><span>浪</span><span>人</span></div>
+    <div class="preloader__bottom">
+      <div class="preloader__count"><span class="js-count">000</span><i>%</i></div>
+      <div class="preloader__word">DRAWING THE BLADE</div>
+    </div>
+    <div class="preloader__bar"><i></i></div>
+  </div>
+  <div class="preloader__slash"></div>
+</div>
+
+<canvas class="petals" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span>VIEW</span></div></div>
+
+<!-- ============ 00 — HEADER ============ -->
+<header class="header">
+  <a href="#top" class="header__logo display" aria-label="RONIN — home">RONIN</a>
+  <nav class="header__nav" aria-label="Main">
+    <a href="#studio"><i>01</i><span>STUDIO</span></a>
+    <a href="#services"><i>02</i><span>SERVICES</span></a>
+    <a href="#work"><i>03</i><span>WORK</span></a>
+    <a href="#process"><i>04</i><span>PROCESS</span></a>
+  </nav>
+  <a href="#contact" class="header__cta btn-fill"><span>LET'S TALK</span><b>↗</b></a>
+  <button class="header__burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="menu" aria-hidden="true">
+  <nav class="menu__nav">
+    <a href="#studio"><i>01</i>STUDIO</a>
+    <a href="#services"><i>02</i>SERVICES</a>
+    <a href="#work"><i>03</i>WORK</a>
+    <a href="#process"><i>04</i>PROCESS</a>
+    <a href="#contact"><i>05</i>CONTACT</a>
+  </nav>
+  <div class="menu__kanji">浪人</div>
+  <a class="menu__mail display" href="mailto:hello@ronin.studio">HELLO@RONIN.STUDIO</a>
+</div>
+
+<main id="top">
+
+<!-- ============ 01 — HERO ============ -->
+<section class="s hero" data-section="hero">
+  <div class="hero__visual" data-reveal="clip">
+    <img class="hero__visual-img" src="assets/img/hero-visual.webp" width="1672" height="941" alt="Close-up of a red-eyed ronin">
+    <img class="hero__visual-oni" src="assets/img/oni-kanji-2.webp" width="440" height="428" alt="">
+  </div>
+  <h2 class="hero__wordmark display wordmark js-fit" aria-label="RONIN"><span>RONIN</span></h2>
+  <div class="deco hero__sakura-r flip-x" data-sway><img src="assets/img/sakura-branch.webp" width="1672" height="941" alt=""></div>
+  <a href="#work" class="cta-red hero__cta magnetic"><span>EXPLORE OUR WORK</span><img src="assets/img/arrow-right.svg" width="23" height="23" alt=""></a>
+  <div class="deco hero__sakura-t" data-sway="r"><img src="assets/img/sakura-top.webp" width="1672" height="941" alt=""></div>
+  <div class="hero__tagline">
+    <div class="role-line" data-fade><img src="assets/img/role-dash.svg" width="36" height="2" alt=""><span>RONIN Studio</span></div>
+    <p class="hero__tag-text" data-lines><span class="line"><span>Ink-born ideas.</span></span><span class="line"><span>Code-sharp execution.</span></span><span class="line"><span>Brands that never bow.</span></span></p>
+  </div>
+  <div class="hero__heading">
+    <p class="eyebrow red" data-fade>Creative &amp; Digital Studio — Tokyo</p>
+    <h1 class="hero__title display" data-lines>
+      <span class="line"><span>EASTERN</span></span>
+      <span class="line red"><span>SOUL</span></span>
+      <span class="line"><span>URBAN</span></span>
+      <span class="line"><span>EDGE</span></span>
+    </h1>
+    <img class="hero__oni" src="assets/img/oni-kanji.webp" width="440" height="428" alt="鬼">
+  </div>
+  <div class="deco hero__koi flip-x" data-float><img src="assets/img/koi.webp" width="1536" height="864" alt=""></div>
+</section>
+
+<!-- ============ 02 — MANIFESTO ============ -->
+<section class="s manifesto" data-section="manifesto">
+  <p class="label red manifesto__label" data-fade>(01) — MANIFESTO</p>
+  <h2 class="manifesto__title h2 display" data-lines>
+    <span class="line"><span>INDEPENDENT</span></span>
+    <span class="line"><span>CREATIVE &amp;</span></span>
+    <span class="line red"><span>DIGITAL STUDIO</span></span>
+  </h2>
+  <div class="manifesto__kanji">
+    <p class="label grey">浪人 / MASTERLESS BY CHOICE</p>
+    <p class="manifesto__kanji-big" data-ink><span>浪</span><span>人</span></p>
+  </div>
+  <div class="manifesto__visual">
+    <div class="manifesto__wall" data-reveal="wipe"><img src="assets/img/sakura-wall.webp" width="1024" height="577" alt="" loading="lazy"></div>
+    <div class="manifesto__geisha" data-parallax="-0.08"><img src="assets/img/geisha.webp" width="1536" height="864" alt="Geisha with cracked porcelain skin and sakura hairpins" loading="lazy"></div>
+    <div class="manifesto__text">
+      <img src="assets/img/kage-kanji.webp" width="1024" height="1024" alt="影" loading="lazy">
+      <p class="body20" data-fade>Based in Tokyo, working worldwide. No master, no templates — every project starts from a blank sheet and a sharp blade.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 — STUDIO ============ -->
+<section class="s studio" id="studio" data-section="studio">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__row marquee__row--red" data-dir="-1">
+      <div class="marquee__track">
+        <span>BRANDING</span><b>鬼</b><span>ART DIRECTION</span><b>侍</b><span>WEB</span><b>道</b><span>MOTION</span><b>桜</b><span>3D</span><b>龍</b>
+      </div>
+    </div>
+    <div class="marquee__row marquee__row--light" data-dir="1">
+      <div class="marquee__track">
+        <span>RONIN STUDIO</span><b>浪</b><span>TOKYO</span><b>人</b><span>EST. 2019</span><b>刀</b><span>INDEPENDENT</span><b>影</b>
+      </div>
+    </div>
+  </div>
+  <div class="studio__bg flip-x">
+    <div class="studio__branch" data-reveal="clip"><img src="assets/img/studio-branch.webp" width="1536" height="864" alt="Sakura branch over a red square" loading="lazy"></div>
+  </div>
+  <div class="studio__content">
+    <p class="label red" data-fade>(02) — STUDIO</p>
+    <h2 class="studio__title h2 display" data-lines>
+      <span class="line"><span>MASTERLESS</span></span>
+      <span class="line red"><span>CREATIVES</span></span>
+      <span class="line"><span>FORGED BY</span></span>
+      <span class="line"><span>JAPANESE</span></span>
+      <span class="line"><span>CULTURE.</span></span>
+    </h2>
+    <img class="studio__oni" src="assets/img/oni-kanji-2.webp" width="440" height="428" alt="" loading="lazy">
+    <p class="studio__body body24" data-fade>Branding, art direction and digital experiences for brands that refuse to follow the herd. Built in Tokyo — shipped worldwide.</p>
+    <a href="#services" class="cta-red studio__cta magnetic"><span>SEE WHAT WE DO</span><img src="assets/img/arrow-right.svg" width="23" height="23" alt=""></a>
+  </div>
+</section>
+
+<!-- ============ 04 — SERVICES ============ -->
+<section class="s services" id="services" data-section="services">
+  <div class="services__petals" aria-hidden="true">
+    <div class="services__petal services__petal--a"><div><img src="assets/img/petals-overlay-1.webp" width="1536" height="864" alt="" loading="lazy"></div></div>
+    <div class="services__petal services__petal--b"><div><img src="assets/img/petals-overlay-2.webp" width="1536" height="864" alt="" loading="lazy"></div></div>
+  </div>
+  <div class="deco services__sakura-r" data-sway><img src="assets/img/sakura-branch.webp" width="1672" height="941" alt="" loading="lazy"></div>
+  <div class="deco services__sakura-l flip-x" data-sway="r"><img src="assets/img/sakura-branch.webp" width="1672" height="941" alt="" loading="lazy"></div>
+  <p class="label red services__label" data-fade>(03) — SERVICES</p>
+  <h2 class="services__title h2 display" data-lines>
+    <span class="line"><span>WHAT WE</span></span>
+    <span class="line red"><span>CUT THROUGH</span></span>
+  </h2>
+  <div class="services__intro">
+    <p class="services__kanji" data-ink>道</p>
+    <div class="services__intro-text">
+      <p class="label grey">道 / THE WAY OF THE BLADE</p>
+      <p class="body20" data-fade>Four disciplines. One blade. We don’t do templates — every project is forged from zero, with the precision of a katana and the soul of a street poster.</p>
+    </div>
+  </div>
+  <ul class="services__list">
+    <li class="srv" data-img="assets/img/work-ryu.webp" data-cap="BRAND IDENTITY — RYU BEVERAGES">
+      <span class="srv__num">01</span><span class="srv__kanji">印</span>
+      <h3 class="srv__title">BRAND IDENTITY</h3>
+      <div class="tags"><span>NAMING</span><span>LOGO</span><span>SYSTEMS</span><span>GUIDELINES</span></div>
+      <span class="srv__arrow">→</span>
+    </li>
+    <li class="srv is-active" data-img="assets/img/geisha-preview.webp" data-cap="ART DIRECTION — KAGE CAMPAIGN">
+      <span class="srv__num">02</span><span class="srv__kanji">美</span>
+      <h3 class="srv__title">ART DIRECTION</h3>
+      <div class="tags"><span>CAMPAIGNS</span><span>AI IMAGERY</span><span>KEY VISUALS</span></div>
+      <span class="srv__arrow">→</span>
+    </li>
+    <li class="srv" data-img="assets/img/work-neozen.webp" data-cap="DIGITAL EXPERIENCE — NEO—ZEN">
+      <span class="srv__num">03</span><span class="srv__kanji">網</span>
+      <h3 class="srv__title">DIGITAL EXPERIENCE</h3>
+      <div class="tags"><span>WEB</span><span>E-COMMERCE</span><span>WEBGL</span><span>UI/UX</span></div>
+      <span class="srv__arrow">→</span>
+    </li>
+    <li class="srv" data-img="assets/img/work-tsuki.webp" data-cap="MOTION &amp; 3D — TSUKI HOTELS">
+      <span class="srv__num">04</span><span class="srv__kanji">動</span>
+      <h3 class="srv__title">MOTION &amp; 3D</h3>
+      <div class="tags"><span>ANIMATION</span><span>3D</span><span>REELS</span><span>SOUND</span></div>
+      <span class="srv__arrow">→</span>
+    </li>
+  </ul>
+  <div class="services__preview" aria-hidden="true">
+    <div class="polaroid">
+      <div class="polaroid__img"><img src="assets/img/geisha-preview.webp" width="1672" height="941" alt="" loading="lazy"></div>
+      <p class="polaroid__cap">ART DIRECTION — KAGE CAMPAIGN</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 — SELECTED WORK ============ -->
+<section class="s work" id="work" data-section="work">
+  <div class="work__brush" data-reveal="wipe"><img src="assets/img/brush-stroke.webp" width="1792" height="768" alt="" loading="lazy"></div>
+  <p class="label red work__label" data-fade>(04) — SELECTED WORK</p>
+  <p class="label grey work__meta" data-fade>2019 — 2026 / 48 PROJECTS</p>
+  <h2 class="work__title display" data-lines><span class="line"><span>SELECTED <em class="red">CUTS</em></span></span></h2>
+  <p class="work__kanji" data-ink>斬</p>
+  <p class="work__intro" data-fade>A handful of brands we helped leave a mark. Scroll slowly — each cut is a story.</p>
+
+  <article class="card card--ryu card--big card--framed">
+    <a href="#contact" class="card__media" data-cursor="view">
+      <img src="assets/img/work-ryu.webp" width="1672" height="941" alt="Silver dragon and red moon — RYU Beverages campaign" loading="lazy">
+      <span class="chip">N°01</span><span class="card__arrow">↗</span>
+    </a>
+    <h3 class="card__title display">RYU BEVERAGES</h3><p class="card__meta">DRINKS — 2025</p>
+    <div class="tags"><span>IDENTITY</span><span>PACKAGING</span><span>CAMPAIGN</span></div>
+  </article>
+  <article class="card card--koi">
+    <a href="#contact" class="card__media" data-cursor="view">
+      <img src="assets/img/work-koi.webp" width="1672" height="941" alt="Torii gate above clouds — KOI Capital" loading="lazy">
+      <span class="chip">N°02</span><span class="card__arrow">↗</span>
+    </a>
+    <h3 class="card__title display">KOI CAPITAL</h3><p class="card__meta">FINTECH — 2025</p>
+    <div class="tags"><span>WEB</span><span>UI/UX</span></div>
+  </article>
+  <article class="card card--fuji">
+    <a href="#contact" class="card__media" data-cursor="view">
+      <img src="assets/img/work-fuji.webp" width="1672" height="941" alt="Mount Fuji under a red sun — Fuji Outdoor" loading="lazy">
+      <span class="chip">N°03</span><span class="card__arrow">↗</span>
+    </a>
+    <h3 class="card__title display">FUJI OUTDOOR</h3><p class="card__meta">APPAREL — 2024</p>
+    <div class="tags"><span>E-COMMERCE</span><span>3D</span></div>
+  </article>
+  <article class="card card--tsuki card--big">
+    <a href="#contact" class="card__media" data-cursor="view">
+      <img src="assets/img/work-tsuki.webp" width="1672" height="941" alt="Floating pagoda under the moon — Tsuki Hotels" loading="lazy">
+      <span class="chip">N°04</span><span class="card__arrow">↗</span>
+    </a>
+    <h3 class="card__title display">TSUKI HOTELS</h3><p class="card__meta">HOSPITALITY — 2024</p>
+    <div class="tags"><span>BRANDING</span><span>WEB</span><span>MOTION</span></div>
+  </article>
+  <article class="card card--neo card--framed">
+    <a href="#contact" class="card__media" data-cursor="view">
+      <img src="assets/img/work-neozen.webp" width="1672" height="941" alt="Cyberpunk Buddha with red HUD — NEO—ZEN" loading="lazy">
+      <span class="chip">N°05</span><span class="card__arrow">↗</span>
+    </a>
+    <h3 class="card__title display">NEO—ZEN</h3><p class="card__meta">AI WELLNESS APP — 2026</p>
+    <div class="tags"><span>PRODUCT</span><span>AI</span><span>MOTION</span><span>3D</span></div>
+  </article>
+  <a href="#contact" class="btn-line work__all magnetic"><span>VIEW ALL 48 CUTS</span><b>→</b></a>
+</section>
+
+<!-- ============ 06 — THE CODE ============ -->
+<section class="s code" data-section="code">
+  <div class="code__petals" aria-hidden="true"><img src="assets/img/petals-overlay-1.webp" width="1536" height="864" alt="" loading="lazy"></div>
+  <div class="code__fade" aria-hidden="true"></div>
+  <div class="code__torii"><img src="assets/img/torii.webp" width="1024" height="577" alt="Tunnel of red torii gates" loading="lazy"></div>
+  <p class="label red code__label" data-fade>(05) — THE CODE</p>
+  <p class="label grey code__meta" data-fade>武士道 / BUSHIDO FOR BRANDS</p>
+  <div class="code__rule" data-line></div>
+  <div class="code__values">
+    <article class="value">
+      <span class="value__kanji">義</span><span class="value__num">01</span>
+      <h3 class="value__title display">GI / INTEGRITY</h3>
+      <p class="body20">We only sign work we believe in. If it doesn’t cut, we don’t ship.</p>
+    </article>
+    <article class="value value--light">
+      <span class="value__kanji">勇</span><span class="value__num">02</span>
+      <h3 class="value__title display">YŪ / COURAGE</h3>
+      <p class="body20">Bold ideas over safe ones. The herd is comfortable — we are not.</p>
+    </article>
+    <article class="value">
+      <span class="value__kanji">誠</span><span class="value__num">03</span>
+      <h3 class="value__title display">MAKOTO / HONESTY</h3>
+      <p class="body20">No fluff, no hidden fees, no 40-page decks. Straight talk, sharp work.</p>
+    </article>
+  </div>
+  <div class="deco code__sakura-l flip-x" data-sway="r"><div><img src="assets/img/sakura-branch-2.webp" width="1672" height="941" alt="" loading="lazy"></div></div>
+  <div class="deco code__sakura-r" data-sway><img src="assets/img/sakura-branch.webp" width="1672" height="941" alt="" loading="lazy"></div>
+  <h2 class="code__title h2-z" data-lines>
+    <span class="line"><span>A CODE WE</span></span>
+    <span class="line red"><span>NEVER BREAK.</span></span>
+  </h2>
+</section>
+
+<!-- ============ 07 — PROCESS ============ -->
+<section class="s process" id="process" data-section="process">
+  <div class="deco process__sakura" data-sway><img src="assets/img/sakura-branch.webp" width="1672" height="941" alt="" loading="lazy"></div>
+  <p class="label red process__label" data-fade>(06) — PROCESS</p>
+  <p class="label grey process__meta" data-fade>4 STEPS / 6–12 WEEKS</p>
+  <h2 class="process__title display" data-lines><span class="line"><span>FROM INK <em class="red">TO IMPACT.</em></span></span></h2>
+  <div class="process__timeline"><i class="process__line"></i></div>
+  <ol class="process__steps">
+    <li class="step"><img class="step__dot" src="assets/img/dot.svg" width="22" height="22" alt="">
+      <div class="step__card">
+        <span class="step__no">STEP 01</span><span class="step__kanji">観</span>
+        <h3 class="step__title display">OBSERVE</h3>
+        <p class="body20">Deep-dive into your brand, market and rivals. We find the crack worth cutting.</p>
+        <span class="step__week">WEEK 01–02</span>
+      </div></li>
+    <li class="step"><img class="step__dot" src="assets/img/dot.svg" width="22" height="22" alt="">
+      <div class="step__card">
+        <span class="step__no">STEP 02</span><span class="step__kanji">描</span>
+        <h3 class="step__title display">SKETCH</h3>
+        <p class="body20">Ink-first concepts and moodboards. Three directions, zero filler.</p>
+        <span class="step__week">WEEK 02–04</span>
+      </div></li>
+    <li class="step is-active"><img class="step__dot" src="assets/img/dot-active.svg" width="22" height="22" alt="">
+      <div class="step__card">
+        <span class="step__no">STEP 03</span><span class="step__kanji">鍛</span>
+        <h3 class="step__title display">FORGE</h3>
+        <p class="body20">Design, build and animate. Pixel-tight, motion-rich, production-ready.</p>
+        <span class="step__week">WEEK 04–10</span>
+      </div></li>
+    <li class="step"><img class="step__dot" src="assets/img/dot.svg" width="22" height="22" alt="">
+      <div class="step__card">
+        <span class="step__no">STEP 04</span><span class="step__kanji">放</span>
+        <h3 class="step__title display">RELEASE</h3>
+        <p class="body20">Launch, measure, refine. We stay on guard after the blade leaves the sheath.</p>
+        <span class="step__week">WEEK 10–12</span>
+      </div></li>
+  </ol>
+</section>
+
+<!-- ============ 08 — NUMBERS ============ -->
+<section class="s numbers" data-section="numbers">
+  <div class="numbers__band"></div>
+  <div class="numbers__cell"></div>
+  <p class="label numbers__label">(07) — RONIN IN NUMBERS</p>
+  <p class="label numbers__meta">数 / SEVEN YEARS, ONE BLADE</p>
+  <i class="numbers__rule numbers__rule--top"></i>
+  <div class="numbers__grid">
+    <div class="num">
+      <span class="num__ghost">作</span><span class="num__idx">01</span>
+      <p class="num__value display"><span data-count="48">48</span>+</p>
+      <p class="num__title">PROJECTS SHIPPED</p>
+      <p class="num__desc">Identities, campaigns and sites — each one cut from zero since 2019.</p>
+    </div>
+    <div class="num">
+      <span class="num__ghost">賞</span><span class="num__idx">02</span>
+      <p class="num__value display"><span data-count="27">27</span></p>
+      <p class="num__title">AWARDS &amp; FEATURES</p>
+      <p class="num__desc">Sites of the Day, honorable mentions and gallery features.</p>
+    </div>
+    <div class="num">
+      <span class="num__ghost">国</span><span class="num__idx">03</span>
+      <p class="num__value display"><span data-count="9" data-pad="2">09</span></p>
+      <p class="num__title">COUNTRIES</p>
+      <p class="num__desc">Clients from Tokyo to Berlin, from New York to Seoul.</p>
+    </div>
+    <div class="num num--dark">
+      <span class="num__ghost">無</span><span class="num__idx">04</span>
+      <p class="num__value display">0</p>
+      <p class="num__title">MASTERS</p>
+      <p class="num__desc">No holding company. No investors. Only the code.</p>
+      <p class="num__micro">浪人 — MASTERLESS SINCE 2019</p>
+    </div>
+  </div>
+  <i class="numbers__rule numbers__rule--bottom"></i>
+</section>
+
+<!-- ============ 09 — FOUNDER ============ -->
+<section class="s founder" data-section="founder">
+  <div class="deco founder__sakura-tr" data-sway><img src="assets/img/sakura-branch.webp" width="1672" height="941" alt="" loading="lazy"></div>
+  <div class="founder__art">
+    <div class="deco founder__sakura-l flip-x" data-sway="r"><img src="assets/img/sakura-branch.webp" width="1672" height="941" alt="" loading="lazy"></div>
+    <div class="founder__geisha" data-reveal="clip"><img src="assets/img/geisha-vr.webp" width="1280" height="1024" alt="Geisha wearing a red VR visor" loading="lazy"></div>
+    <div class="founder__katana"><img src="assets/img/katana.webp" width="1024" height="1536" alt="" loading="lazy"></div>
+    <div class="deco founder__sakura-b flip-x" data-sway><img src="assets/img/sakura-top.webp" width="1672" height="941" alt="" loading="lazy"></div>
+  </div>
+  <i class="founder__rule"></i>
+  <div class="founder__quote">
+    <div class="founder__quote-head">
+      <p class="label red" data-fade>(08) — FOUNDER</p>
+      <blockquote class="founder__q display" data-lines>
+        <span class="line"><span>“A RONIN HAS NO</span></span>
+        <span class="line"><span>MASTER —</span></span>
+        <span class="line red"><span>ONLY A CODE.”</span></span>
+      </blockquote>
+    </div>
+    <p class="body24" data-fade>I started RONIN after a decade inside big agencies, tired of watering down good ideas. Today we are a small, sharp crew of designers, developers and motion artists — no account managers, no middle layers. You talk directly to the people who make the work.</p>
+  </div>
+  <p class="founder__name" data-ink>中村 玲</p>
+  <p class="label grey founder__role">REI NAKAMURA — FOUNDER &amp; ART DIRECTOR</p>
+  <ul class="awards">
+    <li><span>SITE OF THE DAY</span><b>×06</b></li>
+    <li><span>HONORABLE MENTION</span><b>×11</b></li>
+    <li><span>FEATURED GALLERY</span><b>×08</b></li>
+    <li><span>TYPE &amp; MOTION</span><b>×02</b></li>
+  </ul>
+</section>
+
+<!-- ============ 10 — CONTACT CTA ============ -->
+<section class="s contact" id="contact" data-section="contact">
+  <div class="contact__bg"></div>
+  <div class="contact__oni flip-x"><div class="contact__oni-in"><img src="assets/img/oni-mask.webp" width="1672" height="941" alt="Cybernetic oni mask" loading="lazy"></div></div>
+  <p class="label contact__label">(09) — CONTACT</p>
+  <i class="contact__rule" data-line></i>
+  <p class="label contact__slots"><i class="pulse"></i>NEW PROJECTS — Q1 2027: 2 SLOTS LEFT</p>
+  <h2 class="contact__title display" data-lines>
+    <span class="line"><span>LET'S CUT</span></span>
+    <span class="line"><span>SOMETHING</span></span>
+    <span class="line"><span>BOLD.</span></span>
+  </h2>
+  <p class="contact__kanji" data-ink>鬼</p>
+  <a class="contact__mail display" href="mailto:hello@ronin.studio">HELLO@RONIN.STUDIO<i></i></a>
+  <div class="contact__btns">
+    <a href="mailto:hello@ronin.studio?subject=New%20project" class="btn-black magnetic"><span>START A PROJECT</span><b>↗</b></a>
+    <a href="mailto:hello@ronin.studio?subject=15-min%20call" class="btn-outline magnetic"><span>BOOK A 15-MIN CALL</span></a>
+  </div>
+  <div class="deco contact__sakura flip-x" data-sway><div><img src="assets/img/sakura-branch-2.webp" width="1672" height="941" alt="" loading="lazy"></div></div>
+</section>
+
+<!-- ============ 11 — FOOTER ============ -->
+<footer class="s footer" data-section="footer">
+  <i class="footer__rule footer__rule--top"></i>
+  <div class="footer__cols">
+    <div class="footer__col">
+      <p class="label red">STUDIO</p>
+      <p class="body20">2-11-3 Kamimeguro<br>Meguro-ku, Tokyo<br>153-0051, Japan</p>
+    </div>
+    <div class="footer__col">
+      <p class="label red">SOCIAL</p>
+      <ul class="body20 footer__links"><li><a href="#">Instagram —</a></li><li><a href="#">Behance —</a></li><li><a href="#">Dribbble —</a></li><li><a href="#">Telegram —</a></li></ul>
+    </div>
+    <div class="footer__col">
+      <p class="label red">NAVIGATE</p>
+      <ul class="body20 footer__links"><li><a href="#studio">Studio</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li></ul>
+    </div>
+    <div class="footer__col footer__col--news">
+      <p class="label red">NEWSLETTER — ONE LETTER A MONTH</p>
+      <form class="news" onsubmit="event.preventDefault();this.classList.add('is-sent');this.querySelector('input').value='';this.querySelector('input').placeholder='THANK YOU — SEE YOU IN THE INBOX';">
+        <label class="sr-only" for="news-email">Email</label>
+        <input id="news-email" type="email" placeholder="YOUR@EMAIL.COM" required>
+        <button type="submit" aria-label="Subscribe">→</button>
+      </form>
+    </div>
+  </div>
+  <p class="footer__wordmark display wordmark js-fit" aria-hidden="true"><span>RONIN</span></p>
+  <i class="footer__rule footer__rule--bottom"></i>
+  <div class="footer__bottom">
+    <p>© 2026 RONIN STUDIO — ALL RIGHTS RESERVED</p>
+    <p>MADE WITH 刀 IN TOKYO</p>
+    <a href="#top" class="footer__top">BACK TO TOP ↑</a>
+  </div>
+</footer>
+</main>
+
+<script src="assets/js/vendor/gsap.min.js" defer></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/vendor/lenis.min.js" defer></script>
+<script src="assets/js/petals.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

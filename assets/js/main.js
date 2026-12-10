@@ -193,6 +193,41 @@
      Scroll animations
      ====================================================================== */
   function setupScroll() {
+    // pinned gallery first, so every trigger below accounts for its scroll length
+    const mmPin = gsap.matchMedia();
+    mmPin.add('(min-width: 1200px)', () => {
+      const pin = $('.work__pin'), track = $('.work__track'), bar = $('.work__bar i'), num = $('.js-work-n');
+      const cards = $$('.card', track);
+      const dist = () => Math.max(0, track.scrollWidth - pin.clientWidth);
+      const skew = gsap.quickTo(cards, 'skewX', { duration: .5, ease: 'power3' });
+      const tween = gsap.to(track, {
+        x: () => -dist(), ease: 'none',
+        scrollTrigger: {
+          trigger: pin, pin: true, refreshPriority: 10, start: 'top top', end: () => '+=' + dist(), scrub: 1, invalidateOnRefresh: true, anticipatePin: 1,
+          onUpdate: (st) => {
+            bar.style.transform = `scaleX(${st.progress})`;
+            num.textContent = String(Math.min(cards.length, 1 + Math.floor(st.progress * cards.length * .999))).padStart(2, '0');
+            skew(gsap.utils.clamp(-6, 6, st.getVelocity() / -400));
+          }
+        }
+      });
+      cards.forEach((card, i) => {
+        const media = $('.card__media', card), img = $('img', media);
+        gsap.set(img, { scale: 1.16 });
+        gsap.fromTo(img, { xPercent: -5 }, { xPercent: 5, ease: 'none', scrollTrigger: { trigger: card, containerAnimation: tween, start: 'left right', end: 'right left', scrub: true } });
+        gsap.from(card, { y: i % 2 ? 140 : -60, rotation: i % 2 ? 4 : -3, autoAlpha: 0, duration: 1.2, ease: 'expo.out',
+          scrollTrigger: { trigger: card, containerAnimation: tween, start: 'left 92%' } });
+        // 3D tilt toward the cursor
+        const rx = gsap.quickTo(media, 'rotationX', { duration: .6, ease: 'power3' });
+        const ry = gsap.quickTo(media, 'rotationY', { duration: .6, ease: 'power3' });
+        media.addEventListener('pointermove', (e) => {
+          const r = media.getBoundingClientRect();
+          ry(((e.clientX - r.left) / r.width - .5) * 10); rx(-((e.clientY - r.top) / r.height - .5) * 8);
+        });
+        media.addEventListener('pointerleave', () => { rx(0); ry(0); });
+      });
+      return () => { cards.forEach(c => gsap.set(c, { clearProps: 'all' })); };
+    });
     // headings — line mask reveal
     $$('[data-lines]').forEach((el) => {
       if (el.closest('.hero')) return; // hero handled by intro
@@ -216,7 +251,9 @@
         .from(img, { scale: 1.2, duration: 1.4, ease: 'expo.out' }, '<.2');
     });
     $$('[data-reveal="wipe"]').forEach((el) => {
-      gsap.from(el, { clipPath: 'inset(0% 100% 0% 0%)', duration: 1.6, ease: 'expo.inOut', scrollTrigger: { trigger: el, start: 'top 85%' } });
+      gsap.timeline({ scrollTrigger: { trigger: el, start: 'top 78%' } })
+        .from(el, { clipPath: 'inset(0% 100% 0% 0%)', duration: 1.8, ease: 'expo.inOut' })
+        .from(el.querySelector('img'), { scaleX: 1.25, xPercent: -6, duration: 2, ease: 'expo.out' }, '<');
     });
     // brush kanji ink-in
     $$('[data-ink]').forEach((el) => {
@@ -270,43 +307,10 @@
           .from($$('.chip, .card__arrow', media), { scale: 0, duration: .6, ease: 'back.out(2)', stagger: .1 }, '<.5');
       });
     });
-    mm.add('(min-width: 1200px)', () => {
-      const pin = $('.work__pin'), track = $('.work__track'), bar = $('.work__bar i'), num = $('.js-work-n');
-      const cards = $$('.card', track);
-      const dist = () => Math.max(0, track.scrollWidth - pin.clientWidth);
-      const skew = gsap.quickTo(cards, 'skewX', { duration: .5, ease: 'power3' });
-      const tween = gsap.to(track, {
-        x: () => -dist(), ease: 'none',
-        scrollTrigger: {
-          trigger: pin, pin: true, start: 'top top', end: () => '+=' + dist(), scrub: 1, invalidateOnRefresh: true, anticipatePin: 1,
-          onUpdate: (st) => {
-            bar.style.transform = `scaleX(${st.progress})`;
-            num.textContent = String(Math.min(cards.length, 1 + Math.floor(st.progress * cards.length * .999))).padStart(2, '0');
-            skew(gsap.utils.clamp(-6, 6, st.getVelocity() / -400));
-          }
-        }
-      });
-      cards.forEach((card, i) => {
-        const media = $('.card__media', card), img = $('img', media);
-        gsap.set(img, { scale: 1.16 });
-        gsap.fromTo(img, { xPercent: -5 }, { xPercent: 5, ease: 'none', scrollTrigger: { trigger: card, containerAnimation: tween, start: 'left right', end: 'right left', scrub: true } });
-        gsap.from(card, { y: i % 2 ? 140 : -60, rotation: i % 2 ? 4 : -3, autoAlpha: 0, duration: 1.2, ease: 'expo.out',
-          scrollTrigger: { trigger: card, containerAnimation: tween, start: 'left 92%' } });
-        // 3D tilt toward the cursor
-        const rx = gsap.quickTo(media, 'rotationX', { duration: .6, ease: 'power3' });
-        const ry = gsap.quickTo(media, 'rotationY', { duration: .6, ease: 'power3' });
-        media.addEventListener('pointermove', (e) => {
-          const r = media.getBoundingClientRect();
-          ry(((e.clientX - r.left) / r.width - .5) * 10); rx(-((e.clientY - r.top) / r.height - .5) * 8);
-        });
-        media.addEventListener('pointerleave', () => { rx(0); ry(0); });
-      });
-      return () => { cards.forEach(c => gsap.set(c, { clearProps: 'all' })); };
-    });
     gsap.from('.work__kanji', { rotate: -12, scale: .6, autoAlpha: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.work', start: 'top 80%' } });
 
     // the code — torii zoom, rule draw, cards rise
-    gsap.fromTo('.code__torii img', { scale: 1.25 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '.code__torii', start: 'top bottom', end: 'bottom 60%', scrub: true } });
+    gsap.fromTo('.code__torii img', { scale: 1.12, yPercent: 6 }, { scale: 1, yPercent: 0, ease: 'none', scrollTrigger: { trigger: '.code__torii', start: 'top bottom', end: 'bottom 60%', scrub: true } });
     gsap.from('.code__rule', { scaleX: 0, duration: 1.6, ease: 'expo.inOut', scrollTrigger: { trigger: '.code', start: 'top 90%' } });
     gsap.from('.value', { y: 120, autoAlpha: 0, duration: 1.2, ease: 'expo.out', stagger: .14, scrollTrigger: { trigger: '.code__values', start: 'top 90%' } });
     gsap.from('.value__kanji', { clipPath: 'inset(0 0 100% 0)', y: -30, duration: 1.3, ease: 'expo.out', stagger: .14, delay: .3, scrollTrigger: { trigger: '.code__values', start: 'top 85%' } });
@@ -434,5 +438,6 @@
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
   setupScroll();
+  ScrollTrigger.sort();
   preload().then(() => { fitWordmarks(); ScrollTrigger.refresh(); });
 })();

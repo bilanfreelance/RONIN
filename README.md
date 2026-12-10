@@ -12,9 +12,8 @@ Designed in Figma, built as a static site: plain HTML + CSS + JS, no build step.
 - Respects `prefers-reduced-motion`.
 
 ## Fonts
-Headings use **Druk Wide Bold** when it is installed locally (commercial font, not shipped).
-Otherwise the self-hosted **Zalando Sans Expanded Black** is used, with tuned tracking.
-To ship Druk Wide, add the licensed `.woff2` to `assets/fonts/` and a matching `@font-face` rule in `assets/css/fonts.css`.
+Headings use **Druk Wide Bold** (bundled for this private, non-commercial educational case).
+**Zalando Sans Expanded Black** stays as a fallback with tuned tracking.
 Body text uses Inter; kanji use Yuji Boku and Noto Sans JP (subsets only).
 
 ## Run locally

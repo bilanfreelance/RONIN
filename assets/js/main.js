@@ -256,6 +256,9 @@
         .from(el, { clipPath: 'inset(100% 0% 0% 0%)', duration: 1.4, ease: 'expo.inOut' })
         .from(img, { scale: 1.2, duration: 1.4, ease: 'expo.out' }, '<.2');
     });
+    // red sakura band: earlier, smooth wipe
+    const wall = $('.manifesto__wall');
+    if (wall) gsap.from(wall, { clipPath: 'inset(0% 100% 0% 0%)', duration: 1.5, ease: 'power3.out', scrollTrigger: { trigger: wall, start: 'top bottom' } });
     $$('[data-reveal="wipe"]').forEach((el) => {
       gsap.timeline({ scrollTrigger: { trigger: el, start: 'top 78%' } })
         .from(el, { clipPath: 'inset(0% 100% 0% 0%)', duration: 1.8, ease: 'expo.inOut' })

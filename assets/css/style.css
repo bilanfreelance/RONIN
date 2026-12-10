@@ -879,3 +879,35 @@ html.no-js .preloader, html.is-loaded .preloader { display: none; }
   .value:hover .value__title { transform: translateX(1rem); }
 }
 @media (hover: none) { .value:hover { transform: none; box-shadow: none; } }
+
+/* ---------- floating kanji & stamps (CSS individual transforms → no clash with GSAP) ---------- */
+@keyframes ronin-float {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  33%      { translate: calc(var(--fx, 4px) * -1) calc(var(--fy, 12px) * -1); rotate: calc(var(--fr, 2deg) * -1); }
+  66%      { translate: var(--fx, 4px) calc(var(--fy, 12px) * .45); rotate: var(--fr, 2deg); }
+}
+.hero__oni, .studio__oni, .manifesto__kanji-big span, .manifesto__text img, .services__kanji,
+.work__kanji, .contact__kanji, .founder__name, .num__ghost, .value__kanji, .step__kanji, .preloader__kanji {
+  animation: ronin-float var(--fd, 7s) ease-in-out var(--fdl, 0s) infinite;
+  will-change: translate, rotate;
+}
+.hero__oni { --fy: 16px; --fx: 5px; --fr: 3deg; --fd: 6.5s; }
+.studio__oni { --fy: 14px; --fx: 6px; --fr: -3deg; --fd: 7.5s; --fdl: -2s; }
+.manifesto__kanji-big span { display: block; --fy: 10px; --fx: 3px; --fr: 2deg; --fd: 8s; }
+.manifesto__kanji-big span + span { --fdl: -3.5s; --fr: -2deg; }
+.manifesto__text img { --fy: 8px; --fr: 4deg; --fd: 6s; --fdl: -1s; }
+.services__kanji { --fy: 14px; --fx: 4px; --fr: -2deg; --fd: 8.5s; --fdl: -4s; }
+.work__kanji { --fy: 12px; --fx: 5px; --fr: 2.5deg; --fd: 7s; --fdl: -2.5s; }
+.contact__kanji { --fy: 16px; --fx: 6px; --fr: -3deg; --fd: 6.8s; --fdl: -1.5s; }
+.founder__name { --fy: 6px; --fx: 3px; --fr: .8deg; --fd: 9s; }
+.num__ghost { --fy: 10px; --fx: 3px; --fr: 2deg; --fd: 9s; }
+.num:nth-child(2) .num__ghost { --fdl: -2s; } .num:nth-child(3) .num__ghost { --fdl: -4s; } .num:nth-child(4) .num__ghost { --fdl: -6s; }
+.value__kanji { --fy: 7px; --fx: 2px; --fr: 1.5deg; --fd: 7s; }
+.value:nth-child(2) .value__kanji { --fdl: -2.3s; } .value:nth-child(3) .value__kanji { --fdl: -4.6s; }
+.step__kanji { --fy: 8px; --fx: 2px; --fr: 2deg; --fd: 8s; }
+.step:nth-child(2) .step__kanji { --fdl: -2s; } .step:nth-child(3) .step__kanji { --fdl: -4s; } .step:nth-child(4) .step__kanji { --fdl: -6s; }
+.preloader__kanji { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .hero__oni, .studio__oni, .manifesto__kanji-big span, .manifesto__text img, .services__kanji,
+  .work__kanji, .contact__kanji, .founder__name, .num__ghost, .value__kanji, .step__kanji { animation: none; }
+}

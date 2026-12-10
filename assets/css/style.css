@@ -846,3 +846,28 @@ html.no-js .preloader, html.is-loaded .preloader { display: none; }
 @media (min-width: 700px) and (max-width: 1199px) {
   .work__head > .label, .work__title, .work__intro, .work__all { grid-column: 1 / -1; }
 }
+
+/* ---------- Bushido value cards: hover ---------- */
+.value { isolation: isolate; transition: transform .6s var(--ease), box-shadow .6s var(--ease), border-color .4s; cursor: default; }
+.value::before {
+  content: ""; position: absolute; inset: 0; z-index: 0; background: var(--red);
+  transform: scaleY(0); transform-origin: bottom; transition: transform .7s var(--ease);
+}
+.value > * { z-index: 1; }
+.value__kanji { transition: transform .8s var(--ease), color .4s; transform-origin: 30% 80%; }
+.value__title { transition: transform .6s var(--ease), color .4s; }
+.value .body20, .value__num { transition: color .4s; }
+.value:hover { transform: translate(-8px, -8px); box-shadow: 12px 12px 0 #fff; border-color: var(--red); }
+.value:hover::before { transform: scaleY(1); }
+.value:hover .value__kanji { color: #000; transform: scale(1.12) rotate(-6deg); }
+.value:hover .value__title { transform: translateX(10px); color: #fff; }
+.value:hover .body20, .value:hover .value__num { color: #fff; }
+.value--light::before { background: #000; }
+.value--light:hover { box-shadow: 12px 12px 0 var(--red); border-color: #000; }
+.value--light:hover .value__kanji { color: var(--red); }
+@media (min-width: 1200px) {
+  .value:hover { transform: translate(-.8rem, -.8rem); box-shadow: 1.2rem 1.2rem 0 #fff; }
+  .value--light:hover { box-shadow: 1.2rem 1.2rem 0 var(--red); }
+  .value:hover .value__title { transform: translateX(1rem); }
+}
+@media (hover: none) { .value:hover { transform: none; box-shadow: none; } }

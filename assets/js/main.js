@@ -312,8 +312,8 @@
     // the code — torii zoom, rule draw, cards rise
     gsap.fromTo('.code__torii img', { scale: 1.12, yPercent: 6 }, { scale: 1, yPercent: 0, ease: 'none', scrollTrigger: { trigger: '.code__torii', start: 'top bottom', end: 'bottom 60%', scrub: true } });
     gsap.from('.code__rule', { scaleX: 0, duration: 1.6, ease: 'expo.inOut', scrollTrigger: { trigger: '.code', start: 'top 90%' } });
-    gsap.from('.value', { y: 120, autoAlpha: 0, duration: 1.2, ease: 'expo.out', stagger: .14, scrollTrigger: { trigger: '.code__values', start: 'top 90%' } });
-    gsap.from('.value__kanji', { clipPath: 'inset(0 0 100% 0)', y: -30, duration: 1.3, ease: 'expo.out', stagger: .14, delay: .3, scrollTrigger: { trigger: '.code__values', start: 'top 85%' } });
+    gsap.from('.value', { y: 120, autoAlpha: 0, duration: 1.2, ease: 'expo.out', stagger: .14, clearProps: 'transform', scrollTrigger: { trigger: '.code__values', start: 'top 90%' } });
+    gsap.from('.value__kanji', { clipPath: 'inset(0 0 100% 0)', y: -30, duration: 1.3, ease: 'expo.out', stagger: .14, delay: .3, clearProps: 'transform,clipPath', scrollTrigger: { trigger: '.code__values', start: 'top 85%' } });
 
     // process — timeline draws, dots ignite, cards stagger
     const steps = $$('.step');

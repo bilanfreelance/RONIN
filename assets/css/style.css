@@ -649,19 +649,19 @@ html.no-js .preloader, html.is-loaded .preloader { display: none; }
   /* selected work — pinned horizontal gallery */
   .work { height: auto; }
   .s.work > .work__pin { position: relative; height: 100vh; overflow: hidden; }
+  .work__head { position: absolute; left: 0; top: max(9rem, 10vh); width: 192rem; height: 20rem; }
+  .work__head > * { position: absolute; margin: 0; }
+  .work__brush { left: 8rem; top: .8rem; width: 82rem; height: 24.9rem; max-width: none; aspect-ratio: auto; }
+  .work__label { left: 8rem; top: 0; }
+  .work__meta { right: 8rem; top: 0; left: auto; }
+  .work__title { left: 8rem; top: 5rem; font-size: 6.4rem; white-space: nowrap; flex-direction: row; gap: .3em; }
+  .work__intro { left: 124rem; top: 4.2rem; width: 52.5rem; max-width: none; font-size: 4.8rem; line-height: 4.1rem; letter-spacing: -.104em; }
+  .work__kanji { left: 167.5rem; top: 2rem; right: auto; bottom: auto; font-size: 16rem; line-height: 1; }
   .work__track {
-    --top: max(10rem, 12vh); --h: calc(100vh - var(--top) - 9vh);
+    --top: calc(max(9rem, 10vh) + 21rem); --h: calc(100vh - var(--top) - 8vh);
     position: absolute; left: 0; top: var(--top); height: var(--h); width: max-content;
     display: flex; align-items: flex-start; gap: 7rem; padding: 0 8rem; will-change: transform;
   }
-  .work__track .work__head { position: relative; flex: none; width: 74rem; height: 100%; display: flex; flex-direction: column; }
-  .work__head > * { position: relative; margin: 0; }
-  .work__brush { position: absolute; left: -3rem; top: 3rem; width: 52rem; height: 15.8rem; max-width: none; aspect-ratio: auto; }
-  .work__label { order: 1; }
-  .work__title { order: 3; margin-top: 4rem; font-size: 10.4rem; white-space: nowrap; }
-  .work__intro { order: 4; margin-top: auto; width: 46rem; max-width: none; font-size: 4.4rem; line-height: 3.8rem; letter-spacing: -.104em; }
-  .work__meta { order: 2; margin-top: .8rem; }
-  .work__kanji { position: absolute; right: 0; top: auto; bottom: 8rem; left: auto; font-size: 20rem; line-height: 1; }
   .work__track .card { position: relative; flex: none; margin: 0; display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 3rem; perspective: 1400px; }
   .work__track .card > * { position: relative; left: auto; top: auto; right: auto; }
   .work__track .card__media { grid-column: 1 / -1; height: calc((var(--h) - 12rem) * .88); width: auto; aspect-ratio: 66 / 56 !important; margin-bottom: 2.6rem; }

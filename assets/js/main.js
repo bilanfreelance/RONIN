@@ -221,8 +221,6 @@
         const media = $('.card__media', card), img = $('img', media);
         gsap.set(img, { scale: 1.16 });
         gsap.fromTo(img, { xPercent: -5 }, { xPercent: 5, ease: 'none', scrollTrigger: { trigger: card, containerAnimation: tween, start: 'left right', end: 'right left', scrub: true } });
-        gsap.from(card, { y: i % 2 ? 140 : -60, rotation: i % 2 ? 4 : -3, autoAlpha: 0, duration: 1.2, ease: 'expo.out',
-          scrollTrigger: { trigger: card, containerAnimation: tween, start: 'left 92%' } });
         // 3D tilt toward the cursor
         const rx = gsap.quickTo(media, 'rotationX', { duration: .6, ease: 'power3' });
         const ry = gsap.quickTo(media, 'rotationY', { duration: .6, ease: 'power3' });

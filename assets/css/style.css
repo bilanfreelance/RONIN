@@ -42,6 +42,13 @@ html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis.lenis-stopped { overflow: hidden; }
 
+/* ---------- scrollbar ---------- */
+html { scrollbar-width: thin; scrollbar-color: var(--red) var(--black); }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--black); }
+::-webkit-scrollbar-thumb { background: var(--red); border-radius: 0; }
+::-webkit-scrollbar-thumb:hover { background: #ff2a1f; }
+
 /* ---------- type primitives ---------- */
 .display {
   font-family: var(--f-display); font-weight: 900; text-transform: uppercase;
@@ -168,9 +175,10 @@ html.no-js .preloader, html.is-loaded .preloader { display: none; }
 .header {
   position: fixed; left: 0; right: 0; top: 0; z-index: 500; height: 64px; padding: 0 var(--g);
   display: flex; align-items: center; justify-content: space-between;
-  transition: transform .6s var(--ease), background .4s;
+  transition: transform .8s var(--ease), top .6s var(--ease), height .6s var(--ease);
+  will-change: transform;
 }
-.header::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(10,10,10,.85), rgba(10,10,10,0)); opacity: 0; transition: opacity .4s; }
+.header::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(10,10,10,.9), rgba(10,10,10,0)); opacity: 0; transition: opacity .6s var(--ease); }
 .header.is-scrolled::before { opacity: 1; }
 .header.is-hidden { transform: translateY(-110%); }
 .header__logo { font-size: 26px; line-height: .77; --ls: -.05em; }

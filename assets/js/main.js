@@ -137,13 +137,19 @@
 
   /* ---------- header behaviour ---------- */
   const header = $('.header');
-  let lastY = 0;
+  // header: hide on scroll down, show on scroll up — with hysteresis so it never flickers
+  let lastY = 0, anchorY = 0, hidden = false;
   ScrollTrigger.create({
     start: 0, end: 'max',
     onUpdate: (self) => {
       const y = self.scroll();
       header.classList.toggle('is-scrolled', y > 40);
-      header.classList.toggle('is-hidden', y > 400 && y > lastY && !document.body.classList.contains('menu-open'));
+      const dir = y > lastY ? 1 : -1;
+      if ((dir === 1 && hidden) || (dir === -1 && !hidden)) anchorY = y; // still moving the same way
+      if (!hidden && dir === 1 && y > 400 && y - anchorY > 60) { hidden = true; anchorY = y; }
+      if (hidden && dir === -1 && anchorY - y > 40) { hidden = false; anchorY = y; }
+      if (y < 400 || document.body.classList.contains('menu-open')) hidden = false;
+      header.classList.toggle('is-hidden', hidden);
       lastY = y;
     }
   });
